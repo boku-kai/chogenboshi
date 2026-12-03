@@ -1,0 +1,213 @@
+{
+ "id": "w205",
+ "repo": "chogenboshi",
+ "repository": "https://github.com/boku-kai/chogenboshi",
+ "title": "張玄墓誌",
+ "writer": "",
+ "script": "楷書",
+ "era": "北魏",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852167",
+   "title": "魏張玄墓誌",
+   "year": 1910,
+   "source": "https://dl.ndl.go.jp/pid/852167",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852167/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852167/images/001-1.jpg",
+     "thumb": "ndl/852167/thumbs/001-1.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000001",
+     "width": 2949,
+     "height": 3381,
+     "rect": [
+      1607,
+      622,
+      1076,
+      2197
+     ]
+    },
+    {
+     "file": "ndl/852167/images/001-2.jpg",
+     "thumb": "ndl/852167/thumbs/001-2.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000001",
+     "width": 2949,
+     "height": 3381,
+     "rect": [
+      342,
+      613,
+      1091,
+      2215
+     ]
+    },
+    {
+     "file": "ndl/852167/images/002-1.jpg",
+     "thumb": "ndl/852167/thumbs/002-1.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000002",
+     "width": 2949,
+     "height": 3345,
+     "rect": [
+      1631,
+      607,
+      1079,
+      2209
+     ]
+    },
+    {
+     "file": "ndl/852167/images/002-2.jpg",
+     "thumb": "ndl/852167/thumbs/002-2.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000002",
+     "width": 2949,
+     "height": 3345,
+     "rect": [
+      375,
+      602,
+      1079,
+      2212
+     ]
+    },
+    {
+     "file": "ndl/852167/images/003-1.jpg",
+     "thumb": "ndl/852167/thumbs/003-1.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000003",
+     "width": 2949,
+     "height": 3309,
+     "rect": [
+      1622,
+      605,
+      1079,
+      2212
+     ]
+    },
+    {
+     "file": "ndl/852167/images/003-2.jpg",
+     "thumb": "ndl/852167/thumbs/003-2.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000003",
+     "width": 2949,
+     "height": 3309,
+     "rect": [
+      377,
+      593,
+      1076,
+      2218
+     ]
+    },
+    {
+     "file": "ndl/852167/images/004-1.jpg",
+     "thumb": "ndl/852167/thumbs/004-1.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000004",
+     "width": 2949,
+     "height": 3309,
+     "rect": [
+      1598,
+      613,
+      1065,
+      2206
+     ]
+    },
+    {
+     "file": "ndl/852167/images/004-2.jpg",
+     "thumb": "ndl/852167/thumbs/004-2.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000004",
+     "width": 2949,
+     "height": 3309,
+     "rect": [
+      345,
+      607,
+      1076,
+      2206
+     ]
+    },
+    {
+     "file": "ndl/852167/images/005-1.jpg",
+     "thumb": "ndl/852167/thumbs/005-1.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000005",
+     "width": 2949,
+     "height": 3309,
+     "rect": [
+      1643,
+      602,
+      1056,
+      2206
+     ]
+    },
+    {
+     "file": "ndl/852167/images/005-2.jpg",
+     "thumb": "ndl/852167/thumbs/005-2.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000005",
+     "width": 2949,
+     "height": 3309,
+     "rect": [
+      363,
+      584,
+      1094,
+      2206
+     ]
+    },
+    {
+     "file": "ndl/852167/images/006-1.jpg",
+     "thumb": "ndl/852167/thumbs/006-1.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000006",
+     "width": 2949,
+     "height": 3317,
+     "rect": [
+      1643,
+      605,
+      1062,
+      2206
+     ]
+    },
+    {
+     "file": "ndl/852167/images/006-2.jpg",
+     "thumb": "ndl/852167/thumbs/006-2.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852167/R0000006",
+     "width": 2949,
+     "height": 3317,
+     "rect": [
+      360,
+      605,
+      1091,
+      2209
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 293,
+  "books": [
+   {
+    "book": "張玄墓誌 (1910 年の複製)",
+    "year": "1910",
+    "source": "https://dl.ndl.go.jp/pid/852167",
+    "holder": "国立国会図書館",
+    "count": 293,
+    "scripts": {
+     "楷書": 293
+    }
+   }
+  ]
+ }
+}
